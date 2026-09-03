@@ -27,3 +27,5 @@ public class ExactPriceCalculator {
         scanner.close();
     }
 }
+
+//과제제출 커밋용 주석
