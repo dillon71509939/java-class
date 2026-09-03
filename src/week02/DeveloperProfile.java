@@ -1,7 +1,9 @@
+package week02;
+
 import java.util.Scanner;
 
 public class DeveloperProfile {
-    public void main(String[] args) {
+    public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.print("이름: ");
         String name = scanner.nextLine().trim();
